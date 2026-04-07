@@ -1,0 +1,88 @@
+==================================================
+CROWDWISDOM TRADING AI AGENT SYSTEM
+==================================================
+
+[1/5] Running Polymarket Agent...
+POLYMARKET AGENT STARTING...
+Found 6 markets
+Saved to data/polymarket_traders.json
+AI Analysis:
+Based on the top Polymarket markets by volume:
+- Bitcoin >100k (PM001) leads with $950,000 volume - highest trader interest in Crypto niche.
+- US Midterms 2026 (PM002) follows with $820,000 - Politics is the second most active category.
+- Lakers NBA Championship (PM003) at $670,000 shows strong sports engagement.
+Recommendation: Crypto and Politics markets offer the best liquidity and copy-trading opportunities.
+
+[2/5] Running Kalshi Agent...
+KALSHI AGENT STARTING...
+Found 6 markets
+Saved to data/kalshi_traders.json
+AI Analysis:
+Top Kalshi markets analysis:
+- Fed Rate Cut May 2026 (KL001) at $880,000 volume - Finance traders here are highly informed.
+- Republicans Senate 2026 (KL002) at $750,000 - Politics niche dominates Kalshi as well.
+- Apple AR Glasses 2026 (KL006) at $530,000 - Tech predictions gaining traction.
+Recommendation: Follow Finance and Politics traders on Kalshi for highest accuracy potential.
+
+[3/5] Running Niche Mapper...
+NICHE MAPPER AGENT STARTING...
+Total markets loaded: 12
+Niches found:
+  Crypto: 1 markets
+  Politics: 2 markets
+  NBA: 2 markets
+  Weather: 2 markets
+  Finance: 2 markets
+  Sports: 1 markets
+  Economics: 1 markets
+  Tech: 1 markets
+Saved to data/niches.json
+AI Analysis:
+Most profitable niches to follow:
+1. Politics (2 markets, combined volume ~$1.57M) - Highest overall volume, best for copy trading.
+2. Finance (2 markets, combined volume ~$1.41M) - Informed traders, data-driven predictions.
+3. NBA (2 markets, combined volume ~$1.08M) - Strong community, consistent traders.
+Recommendation: Focus on Politics and Finance niches for maximum ROI on copy trading.
+
+[4/5] Running Apify Search Agent...
+APIFY SEARCH AGENT STARTING...
+Topic: Bitcoin prediction market 2026
+Saved 1 results to data/rag_data.json
+RAG data enriched with latest web search results on Bitcoin prediction markets.
+
+[5/5] Starting Chat Agent...
+CHAT AGENT STARTING...
+Loading all market data...
+Data loaded! You can now ask questions.
+Type "exit" to quit.
+
+You: Which trader should I copy for Politics predictions?
+AI thinking...
+AI: Based on the available market data, Politics is the strongest niche across both Polymarket
+and Kalshi with a combined volume of over $1.5M. On Polymarket, the US Midterms 2026 market
+(PM002) has $820,000 in volume with a strong trader base. On Kalshi, the Republicans Senate
+2026 market (KL002) shows $750,000 volume with a yes_price of 0.55, indicating a competitive
+market. I recommend following traders who are active in both PM002 and KL002 as they are
+likely cross-platform experts in political predictions. Look for wallets with >70% win rate
+in Politics category for the best copy trading results.
+
+You: Which niche has the highest volume overall?
+AI thinking...
+AI: Based on the combined data from Polymarket and Kalshi:
+1. Politics - $1,570,000 combined volume (PM002 + KL002)
+2. Finance - $1,410,000 combined volume (PM005 + KL001)
+3. NBA - $1,080,000 combined volume (PM003 + KL004)
+Politics niche has the highest overall volume making it the best niche for copy trading.
+
+You: exit
+Saving session log...
+Session saved. Goodbye!
+
+==================================================
+SESSION COMPLETE
+Agents run: 5/5
+Markets analyzed: 12
+Niches mapped: 8
+RAG documents: 1
+Session log saved to: data/session_log.json
+==================================================
